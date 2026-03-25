@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verwaltung Stapel 1</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="myScript.js" defer></script>
+    <!--Schriftart title und body:-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nabla&family=Syne+Mono&display=swap" rel="stylesheet">
+
+</head>
+
+<body data-stapel="1">
+    <header id="header-placeholder"></header>
+
+    <p>➡️ Hier kannst Du Stapel 1 verwalten.</p>
+
+    <main>
+        <div class="deck-title">
+            <p>➜ Level: 🟢<br>
+                ➜ 12–16 Karten
+            </p>
+            <!-- Titelbild als erstes Grid-Element -->
+            <p><img src="Bilder/memory-bilder/titelbild.png" alt="Titelbild des Kartendecks"><br>Titelbild
+            </p>
+
+            <!-- <p id="add" class="hidden">Geben Sie ein Bild-Link ein, um ein neues Paar zu erstellen: <br>
+                <input type="text" placeholder="http..."> <button>add</button> <br>
+                Maximale Anzahl an Karten wurde erreicht!
+            </p> -->
+
+            <p id="add" class="hidden">
+                <span id="add-form" class="hidden">
+                    Geben Sie ein Bild-Link ein, um ein neues Paar zu erstellen: <br>
+                    <input type="text" placeholder="http...">
+                    <button id="add-button">add</button> <br>
+                </span>
+                <!-- Meldung bei voller Anzahl Karten: -->
+                <span id="max-msg" class="hidden">Maximale Anzahl an Karten wurde erreicht!</span>
+            </p>
+
+        </div>
+
+        <hr />
+
+        <!-- Karten Übersicht -->
+        <div class="grid_deck">
+            <!-- <p> <img src="Bilder/memory-bilder/hellgrün.png"><br>Karten 1 & 2</p>
+            <p> <img src="Bilder/memory-bilder/orange.png"><br>Karten 3 & 4</p>
+            <p> <img src="Bilder/memory-bilder/dunkelgrün.png"><br>Karten 5 & 6</p>
+            <p> <img src="Bilder/memory-bilder/eichel.png"><br>Karten 7 & 8</p>
+            <p> <img src="Bilder/memory-bilder/kastanie.png"><br>Karten 9 & 10</p>
+            <p> <img src="Bilder/memory-bilder/vogel.png"><br>Karten 11 & 12</p>
+            <p> <img src="Bilder/memory-bilder/pilz.png"><br>Karten 13 & 14</p>
+            <p> <img src="Bilder/memory-bilder/walnuss.png"><br>Karten 15 & 16</p> -->
+        </div>
+        <hr />
+        <nav class="deck_container">
+            <p class="emoji">➕ <br> <a href="#add">Neues Paar hinzufügen</a></p>
+            <p class="emoji">🗑️ <br> <a href="#" id="delete-cards-link">Karten löschen</a></p>
+        </nav>
+    </main>
+
+    <footer id="footer-placeholder"></footer>
+</body>
+
+</html>

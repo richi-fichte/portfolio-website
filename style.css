@@ -1,0 +1,420 @@
+ html {
+   color: black;
+   background-color: white;
+   height: 100%;
+   /* Chatgpt: footer erscheint erst an Display-Ende */
+ }
+
+ .title {
+   /*von Google: Titel-font*/
+   text-align: center;
+   font-family: "Nabla", system-ui;
+   font-optical-sizing: auto;
+   font-weight: 400;
+   font-style: normal;
+   font-variation-settings:
+     "EDPT" 100,
+     "EHLT" 12;
+ }
+
+ h1 {
+   /*Titel shadow*/
+   font-size: 50px;
+   text-shadow: 0px 20px 20px #a5a5a5;
+ }
+
+ h2 {
+   text-align: center;
+ }
+
+ .syne-mono-regular {
+   /*Google: body-font*/
+   font-family: "Syne Mono", monospace;
+   font-weight: 400;
+   font-style: normal;
+ }
+
+ body {
+   /*ChatGPT*/
+   display: flex;
+   /* =header, main, footer werden untereinander angeordnet*/
+   flex-direction: column;
+   /* =header, main, footer werden untereinander angeordnet*/
+   font-family: 'Syne Mono', monospace;
+   min-height: 100vh;
+   /* Body mindestens so hoch wie Viewport */
+ }
+
+ body::before {
+   /*Chatgpt: Hintergrundbild der Webseite*/
+   content: "";
+   position: fixed;
+   /* Bild bleibt beim Scrollen stehen */
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   background-image: url('https://plus.unsplash.com/premium_photo-1719613532262-c9a3b2fc7d24?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8bWVtb3J5JTIwZ2FtZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=800');
+   background-size: cover;
+   background-position: center;
+   opacity: 0.15;
+   /*Bild-Transparenz*/
+   z-index: -1;
+   /* Bild hinter den Inhalt legen */
+ }
+
+ main {
+   /*ChatGPT*/
+   flex: 1;
+   /* füllt den freien Platz zwischen Header und Footer */
+   text-align: center;
+   padding: 30px 5px;
+   /*oben,unten=30px, links,rechts=5px*/
+ }
+
+ nav {
+   text-align: center;
+ }
+
+ a {
+   /*Design Links in Menüzeile*/
+   font: 14px 'Syne Mono';
+   text-decoration: none;
+   color: white;
+   padding: 0px 5px 0px 5px;
+   border-right: 2px solid white;
+ }
+
+ .mainNav {
+   /*Menüzeile*/
+   height: 30px;
+   background: rgb(173, 15, 217);
+   padding-top: 7px;
+   padding-left: 5px;
+   margin-top: 20px;
+   box-shadow: 4px -6px grey;
+ }
+
+ .current { /*aktueller Link im Menü hervorheben*/
+   background-color: #e0e0e0a5; /* andere Hintergrundfarbe */
+   color: black; /* andere Textfarbe d10000*/
+   font-weight: bold;
+ }
+
+
+ table {
+   width: 100%;
+   table-layout: fixed;
+   /*Tabelle wird über volle Seitenbreite gleichmäßig verteilt*/
+ }
+
+ th {
+   /*Design Kopfzeile Tabelle Highscores*/
+   background-color: #f3aa1a;
+   padding: 10px;
+   border-radius: 15px;
+   /*runde Ecken*/
+ }
+
+ td {
+   /*Design untere Zeilen Tabelle Highscores*/
+   padding: 10px;
+ }
+
+ tr:hover {
+   /*Hover-Effekt Tabelle*/
+   background-color: rgba(243, 171, 26, 0.5);
+ }
+
+ a:hover {
+   text-decoration: underline;
+ }
+
+ .container {
+   /*Menüzeile Startseite*/
+   display: grid;
+   grid-template-rows: repeat(1, 1fr);
+   grid-template-columns: repeat(3, 1fr);
+   text-align: center;
+ }
+
+ .container p:hover {
+   /*Hintergrund Menüzeile Startseite*/
+   background-color: rgba(243, 171, 26, 0.8);
+   border-radius: 15px;
+ }
+
+ .container a {
+   /*Schrift Links Menüzeile Startseite*/
+   color: black;
+   font-weight: bold;
+   font-size: 25px;
+   border-right: none;
+ }
+
+ .deck_container {
+   /*Bearbeitungs-Menü Stapel 1,2,3*/
+   display: grid;
+   grid-template-columns: repeat(2, 1fr);
+ }
+
+ .deck_container a {
+   /*Text unter Emojis in Kartendeck-Verwaltung*/
+   color: black;
+   font-weight: bold;
+   font-size: 18px;
+   border-right: none;
+ }
+
+ .grid_deck {
+   /*Übersicht der Spielkarten*/
+   display: grid;
+   grid-template-columns: repeat(4, 1fr);
+ }
+
+ .grid_deck p:hover {
+   font-weight: bold;
+ }
+
+ .deck-title {
+   /*Titelbild Kartendeck*/
+   display: grid;
+   grid-template-columns: repeat(3, 1fr);
+   font-weight: bold;
+ }
+
+ .deck-title p {
+   /*Beschriftung jeweiliger Stapel*/
+   font-size: 24px;
+   text-align: center;
+ }
+
+ .hidden {
+   /*ChatGPT*/
+   /*neues zusätzliches Element zum Verwalten darstellen lassen*/
+   display: none;
+   color: #ff5858;
+ }
+
+ :target {
+   /*ChatGPT*/
+   /*neues zusätzliches Element zum Verwalten darstellen lassen*/
+   display: block;
+ }
+
+ input {
+   border-radius: 10px;
+   margin: 1px;
+   border-color: rgb(173, 15, 217);
+
+ }
+
+ .player {
+   /*Auswahl Spiele 1,2,3*/
+   display: grid;
+   grid-template-columns: repeat(3, 1fr);
+   font-family: 'Syne Mono', monospace;
+ }
+
+ .player p:hover {
+   font-weight: bold;
+ }
+
+ .emoji {
+   font-size: 50px;
+ }
+
+ .grid-container {
+   /*Übersicht 3 Stapel in Deck-Verwaltung*/
+   display: grid;
+   grid-template-columns: repeat(3, 1fr);
+   text-align: center;
+ }
+
+ .grid-container a {
+   color: black;
+   font-weight: bold;
+   font-size: 18px;
+   border-right: none;
+ }
+
+ img {
+   border: brown;
+   border-style: solid;
+   box-shadow: 10px -10px rgba(222, 101, 255, 0.5);
+   margin: 5px;
+   width: 50%;
+   /*Bilder nehmen halbe Breite des Containers ein*/
+   height: auto;
+ }
+
+ img:hover {
+   /*Kartenrahmen bei Hover schwärzen*/
+   border: black;
+   border-style: solid;
+ }
+
+ button {
+   /* =add-Button Verwaltung*/
+   font-size: 15px;
+   font: bold;
+   font-family: 'Syne Mono', monospace;
+   background-image: green;
+   /*Standardfarbe*/
+   padding: 10px;
+   /*Normalzustand Button*/
+   cursor: pointer;
+   /*Mauszeiger zum Pointer machen*/
+   border-radius: 40px;
+   /*Ecken abrunden*/
+ }
+
+ .delete_highscore {
+   text-align: center;
+   font-weight: bold;
+ }
+
+ .delete_highscore button {
+   background-color: #ff5858;
+   font-size: 20px;
+   border-color: black;
+   padding-left: 50px;
+   padding-right: 50px;
+   height: 50px;
+ }
+
+ .start {
+   text-align: center;
+   font-size: 35px;
+   font: bold;
+   font-family: 'Syne Mono', monospace;
+   color: white;
+   transition: padding 0.5s ease;
+   background-image: linear-gradient(to bottom, red, orange);
+   /*Standardfarbe*/
+   padding: 14px;
+   /*Normalzustand Button*/
+   cursor: pointer;
+   /*Mauszeiger zum Pointer machen*/
+   border-radius: 35px;
+   /*Ecken abrunden*/
+ }
+
+ .start:hover {
+   padding: 16px;
+   /*Vergrößerung Button*/
+   background-image: linear-gradient(to top, red, orange);
+   /*Farbwechsel bei hover*/
+ }
+
+ .footer {
+   background-color: rgb(173, 15, 217);
+   color: white;
+   text-align: center;
+   padding: 15px;
+ }
+
+ /*Deisgn der Checkboxes, wenn man Karten löschen möchte*/
+ .checkbox-card {
+   margin-right: 5px;/*Rand an den Checkboxes*/
+   width: 24px;
+   height: 24px;
+   accent-color: #ff5858;/* Kästchen-Farbe */
+   cursor: pointer;/* Maus zeigt Hand beim hover */
+ }
+
+.delete-card {
+    display: block; /* Button wird zu Block-Element */
+    margin: 10px auto 0; /* Oben 10px Abstand, horizontal automatisch zentriert */
+    background-color: #ff5858;
+}
+
+ @media (max-width: 600px) {
+
+   /*für Handyansicht*/
+   /*mithilfe ChatGPT*/
+   .container {
+     grid-template-columns: repeat(1, 1fr);
+     margin-bottom: 10px;
+   }
+
+   .emoji {
+     font-size: 40px;
+     /*Emojis etwas kleiner machen*/
+     margin: 15px;
+     /* Abstände zwischen Links schmälern*/
+   }
+
+   @keyframes pulse {
+
+     /*bei Handyansicht soll Start-Button animiert sein*/
+     50% {
+       /*nach Hälfte der Animations-Zeit bei 25px sein*/
+       padding: 25px;
+     }
+   }
+
+   .start {
+     animation: pulse 2s;
+     animation-iteration-count: infinite;
+   }
+
+   .mainNav {
+     display: flex;
+     flex-direction: column;
+     /* untereinander statt nebeneinander */
+     height: auto;
+     padding: 10px;
+     /*Innenabstand */
+   }
+
+   .mainNav a {
+     margin: 10px;
+     /* Abstand zwischen Links */
+     border-right: none;
+     /* weiße Kästchen entfernen */
+     border-left: 2px solid white;
+     /* weiße Kästchen links hinzufügen */
+     text-align: center;
+   }
+
+   a:hover,
+   .container a:not {
+     /*Menüzeile Startseite soll nicht betroffen sein*/
+     background-color: rgb(201, 82, 234);
+     text-decoration: none;
+   }
+
+   .player {
+     grid-template-columns: repeat(1, 1fr);
+   }
+
+   .grid_deck {
+     /*schmaleres Kartendeck-Format*/
+     grid-template-columns: repeat(2, 1fr);
+   }
+
+   .deck-title {
+     display: block;
+   }
+
+   .deck-title p {
+     font-size: 18px;
+   }
+
+   .deck_container {
+     display: block;
+   }
+
+   .grid-container {
+     /*Übersicht 3 Stapel in Deck-Verwaltung*/
+     display: block;
+   }
+
+   table {
+     display: block;
+     /*Elemente darin nehmen volle Breite ein*/
+     overflow-x: auto;
+     /*Tabelle horizontal scrollbar*/
+   }
+ }

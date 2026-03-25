@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Highscores</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="main.js" defer></script>
+    <script src="myScript.js" defer></script>
+    <!--Schriftart title und body:-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nabla&family=Syne+Mono&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <header id="header-placeholder"></header>
+
+    <p>➡️ Hier kannst Du deine Highscores einsehen.</p>
+
+    <main>
+        <table id="highscore-table">
+            <thead>
+                <th>Platz</th> <!--th = Kopfzeile-->
+                <th>Spieler</th>
+                <th>Datum</th>
+                <th>Spieldauer in sek.</th>
+                <th>Anzahl Züge</th>
+                <th>Level</th>
+            </thead>
+            <tbody>
+
+            </tbody>
+        </table>
+
+        <hr />
+
+        <form id="scoreForm">
+            Spielername: <input name="spieler" type="string" required><br>
+            <!-- datum: <input name="datum" type="string" required><br> -->
+            Spieldauer in Sek.: <input name="spieldauer" type="number" min="1" required><br>
+            Anzahl Züge: <input name="zuege" type="number" min="0" required><br>
+            Level: <input name="level" type="number" min="1" max="3" required><br><br>
+            <button type="submit">Speichern</button>
+        </form>
+
+        <p class="delete_highscore">Highscores löschen: <button id="myButton">🗑️</button></p>
+    </main>
+
+    <footer id="footer-placeholder"></footer>
+
+</body>
+
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verwaltung Stapel 2</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="myScript.js" defer></script>
+    <!--Schriftart title und body:-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nabla&family=Syne+Mono&display=swap" rel="stylesheet">
+
+</head>
+
+<body data-stapel="2">
+    <header id="header-placeholder"></header>
+
+    <p>➡️ Hier kannst Du Stapel 2 verwalten.</p>
+
+    <main>
+        <div class="deck-title">
+            <p>➜ Level: 🟡🟡<br>
+                ➜ 18–24 Karten
+            </p>
+            <!-- Titelbild als erstes Grid-Element -->
+            <p><img src="Bilder/memory-bilder-2/titelbild.png" alt="Titelbild des Kartendecks"><br>Titelbild
+            </p>
+            <p id="add" class="hidden">
+                <span id="add-form" class="hidden">
+                    Geben Sie ein Bild-Link ein, um ein neues Paar zu erstellen: <br>
+                    <input type="text" placeholder="http...">
+                    <button id="add-button">add</button> <br>
+                </span>
+                <!-- Meldung bei voller Anzahl Karten: -->
+                <span id="max-msg" class="hidden">Maximale Anzahl an Karten wurde erreicht!</span>
+            </p>
+        </div>
+
+        <hr />
+
+        <!-- Karten Übersicht -->
+        <div class="grid_deck">
+            <!-- <p> <img src="Bilder/memory-bilder-2/astronaut.png"><br>Karten 1 & 2</p>
+            <p> <img src="Bilder/memory-bilder-2/erde.png"><br>Karten 3 & 4</p>
+            <p> <img src="Bilder/memory-bilder-2/jupiter.png"><br>Karten 5 & 6</p>
+            <p> <img src="Bilder/memory-bilder-2/komet.png"><br>Karten 7 & 8</p>
+            <p> <img src="Bilder/memory-bilder-2/mars.png"><br>Karten 9 & 10</p>
+            <p> <img src="Bilder/memory-bilder-2/rakete.png"><br>Karten 11 & 12</p>
+            <p> <img src="Bilder/memory-bilder-2/saturn.png"><br>Karten 13 & 14</p>
+            <p> <img src="Bilder/memory-bilder-2/sonne.png"><br>Karten 15 & 16</p>
+            <p> <img src="Bilder/memory-bilder-2/erde-mars.png"><br>Karten 17 & 18</p>
+            <p> <img src="Bilder/memory-bilder-2/saturn-rot.png"><br>Karten 19 & 20</p>
+            <p> <img src="Bilder/memory-bilder-2/mond-erde.png"><br>Karten 21 & 22</p>
+            <p> <img src="Bilder/memory-bilder-2/sonne-erde.png"><br>Karten 23 & 24</p> -->
+        </div>
+
+        <hr />
+
+        <nav class="deck_container">
+            <p class="emoji">➕ <br> <a href="#add">Neues Paar hinzufügen</a></p>
+            <p class="emoji">🗑️ <br> <a href="#" id="delete-cards-link">Karten löschen</a></p>
+        </nav>
+    </main>
+
+    <footer id="footer-placeholder"></footer>
+</body>
+
+</html>
